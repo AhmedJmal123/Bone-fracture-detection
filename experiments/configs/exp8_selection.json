@@ -1,0 +1,26 @@
+{
+  "strategy": {
+    "name": "clahe_combo",
+    "clahe": true,
+    "morph": "blackhat",
+    "kernel_size": 11,
+    "kernel_shape": "ellipse",
+    "iterations": 1,
+    "weight": 1.0,
+    "clip_limit": 2.0,
+    "tile_grid": 8,
+    "description": "CLAHE + blackhat + gradient (two best morphology enhancements on validation)",
+    "steps": [
+      {
+        "op": "gradient",
+        "kernel_size": 3,
+        "weight": 0.5
+      }
+    ]
+  },
+  "derived_from": [
+    "exp6_clahe_blackhat",
+    "exp7_clahe_gradient"
+  ],
+  "criterion": "val_mask_map50"
+}

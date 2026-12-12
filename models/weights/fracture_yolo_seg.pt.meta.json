@@ -1,0 +1,27 @@
+{
+  "experiment": "exp6_clahe_blackhat",
+  "strategy": "clahe_blackhat",
+  "strategy_spec": {
+    "name": "clahe_blackhat",
+    "clahe": true,
+    "morph": "blackhat",
+    "kernel_size": 11,
+    "kernel_shape": "ellipse",
+    "iterations": 1,
+    "weight": 1.0,
+    "clip_limit": 2.0,
+    "tile_grid": 8,
+    "description": "CLAHE \u2212 black-hat: I \u2212 BTH(I) (ellipse, 11 px @640).",
+    "steps": []
+  },
+  "imgsz": 640,
+  "base_model": "yolo11n-seg.pt",
+  "epochs_requested": 30,
+  "train_seconds": 1881.9,
+  "fraction": 1.0,
+  "device": "0",
+  "smoke_test": false,
+  "epochs_completed": 30,
+  "image_threshold": 0.05,
+  "postprocess": {}
+}

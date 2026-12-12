@@ -1,0 +1,67 @@
+{
+  "source": "https://figshare.com/articles/dataset/The_dataset/22363012",
+  "n_image_files": 4083,
+  "n_csv_rows": 4083,
+  "n_duplicate_csv_rows": 0,
+  "n_images": 4083,
+  "n_fractured": 719,
+  "n_non_fractured": 3364,
+  "n_instances": 924,
+  "n_coco_images": 719,
+  "n_coco_annotations": 924,
+  "coco_categories": [
+    {
+      "id": 1,
+      "name": "fractured"
+    }
+  ],
+  "instances_per_fractured_image": {
+    "1": 548,
+    "2": 146,
+    "3": 17,
+    "4": 7,
+    "5": 1
+  },
+  "regions": {
+    "leg": 2124,
+    "hand": 1281,
+    "mixed": 398,
+    "hip": 179,
+    "shoulder": 101
+  },
+  "regions_fractured": {
+    "hand": 381,
+    "leg": 212,
+    "mixed": 106,
+    "hip": 10,
+    "shoulder": 10
+  },
+  "image_sizes_top5": {
+    "373x454": 2684,
+    "454x373": 1043,
+    "2304x2880": 303,
+    "1760x2140": 24,
+    "2880x2304": 23
+  },
+  "channels": {
+    "3": 3478,
+    "1": 605
+  },
+  "n_exact_duplicate_groups": 12,
+  "n_images_in_duplicate_groups": 27,
+  "issues": {
+    "exact_duplicate": 27,
+    "exif_orientation_applied": 25,
+    "image_in_both_folders": 2
+  },
+  "annotation_formats_available": [
+    "COCO JSON",
+    "PASCAL VOC",
+    "VGG JSON",
+    "YOLO"
+  ],
+  "notes": [
+    "Official YOLO labels are bounding boxes only; segmentation labels are generated from COCO polygons.",
+    "Utilities/Fracture Split covers fractured images only, so a new stratified split over all images is used."
+  ]
+}

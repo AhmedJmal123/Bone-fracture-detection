@@ -1,0 +1,17 @@
+# Python 3.11 (tested on Windows 11).
+# PyTorch: install FIRST with the build matching your hardware (see README):
+#   GPU (CUDA 12.1):  pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu121
+#   CPU only:         pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1
+torchvision==0.20.1
+ultralytics==8.3.40
+opencv-python==4.10.0.84
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.5.2
+matplotlib==3.9.2
+PyYAML==6.0.2
+Pillow==10.4.0
+streamlit==1.40.1
+pyarrow==17.0.0          # pinned: newer pyarrow requires NumPy 2 (incompatible with numpy 1.26 above)
+pytest==8.3.3

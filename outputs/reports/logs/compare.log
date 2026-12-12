@@ -1,0 +1,41 @@
+         experiment       strategy  epochs  val_box_map50  val_mask_map50  val_mask_map50_95   val_f1  val_roc_auc  val_dice
+      exp1_original       original      30       0.284270        0.287062           0.110855 0.656716     0.787232  0.341703
+         exp2_clahe          clahe      30       0.277557        0.270404           0.110302 0.681319     0.821554  0.331535
+ exp3_clahe_opening  clahe_opening      30       0.211448        0.225926           0.077812 0.619048     0.774704  0.326345
+ exp4_clahe_closing  clahe_closing      30       0.220445        0.228510           0.091405 0.640777     0.782074  0.280509
+  exp5_clahe_tophat   clahe_tophat      30       0.277096        0.243980           0.098329 0.659794     0.781693  0.348036
+exp6_clahe_blackhat clahe_blackhat      30       0.333423        0.314719           0.128709 0.687783     0.828100  0.374732
+exp7_clahe_gradient clahe_gradient      30       0.240689        0.245965           0.099284 0.647059     0.819215  0.350727
+[select] {"selected_experiment": "exp6_clahe_blackhat", "strategy": "clahe_blackhat", "criterion": "val_mask_map50", "tiebreak": "val_roc_auc", "val_mask_map50": 0.3147186725997075, "val_roc_auc": 0.828099503209196}
+[exp8] CLAHE + blackhat + gradient (two best morphology enhancements on validation) -> C:\Users\user\Projet-MM-VF\bone-fracture-detection\experiments\configs\strategy_clahe_combo.json
+         experiment       strategy  epochs  val_box_map50  val_mask_map50  val_mask_map50_95   val_f1  val_roc_auc  val_dice
+      exp1_original       original      30       0.284270        0.287062           0.110855 0.656716     0.787232  0.341703
+         exp2_clahe          clahe      30       0.277557        0.270404           0.110302 0.681319     0.821554  0.331535
+ exp3_clahe_opening  clahe_opening      30       0.211448        0.225926           0.077812 0.619048     0.774704  0.326345
+ exp4_clahe_closing  clahe_closing      30       0.220445        0.228510           0.091405 0.640777     0.782074  0.280509
+  exp5_clahe_tophat   clahe_tophat      30       0.277096        0.243980           0.098329 0.659794     0.781693  0.348036
+exp6_clahe_blackhat clahe_blackhat      30       0.333423        0.314719           0.128709 0.687783     0.828100  0.374732
+exp7_clahe_gradient clahe_gradient      30       0.240689        0.245965           0.099284 0.647059     0.819215  0.350727
+[select] {"selected_experiment": "exp6_clahe_blackhat", "strategy": "clahe_blackhat", "criterion": "val_mask_map50", "tiebreak": "val_roc_auc", "val_mask_map50": 0.3147186725997075, "val_roc_auc": 0.828099503209196}
+[exp8] CLAHE + blackhat + gradient (two best morphology enhancements on validation) -> C:\Users\user\Projet-MM-VF\bone-fracture-detection\experiments\configs\strategy_clahe_combo.json
+           experiment       strategy  epochs  val_box_map50  val_mask_map50  val_mask_map50_95   val_f1  val_roc_auc  val_dice
+        exp1_original       original      30       0.284270        0.287062           0.110855 0.656716     0.787232  0.341703
+           exp2_clahe          clahe      30       0.277557        0.270404           0.110302 0.681319     0.821554  0.331535
+   exp3_clahe_opening  clahe_opening      30       0.211448        0.225926           0.077812 0.619048     0.774704  0.326345
+   exp4_clahe_closing  clahe_closing      30       0.220445        0.228510           0.091405 0.640777     0.782074  0.280509
+    exp5_clahe_tophat   clahe_tophat      30       0.277096        0.243980           0.098329 0.659794     0.781693  0.348036
+  exp6_clahe_blackhat clahe_blackhat      30       0.333423        0.314719           0.128709 0.687783     0.828100  0.374732
+  exp7_clahe_gradient clahe_gradient      30       0.240689        0.245965           0.099284 0.647059     0.819215  0.350727
+exp8_best_combination    clahe_combo      30       0.309771        0.295365           0.122736 0.722222     0.838552  0.375954
+[select] {"selected_experiment": "exp6_clahe_blackhat", "strategy": "clahe_blackhat", "criterion": "val_mask_map50", "tiebreak": "val_roc_auc", "val_mask_map50": 0.3147186725997075, "val_roc_auc": 0.828099503209196}
+[deploy] C:\Users\user\Projet-MM-VF\bone-fracture-detection\experiments\results\exp6_clahe_blackhat\weights\best.pt -> C:\Users\user\Projet-MM-VF\bone-fracture-detection\models\weights\fracture_yolo_seg.pt
+           experiment       strategy  epochs  val_box_map50  val_mask_map50  val_mask_map50_95   val_f1  val_roc_auc  val_dice
+        exp1_original       original      30       0.284270        0.287062           0.110855 0.656716     0.787232  0.341703
+           exp2_clahe          clahe      30       0.277557        0.270404           0.110302 0.681319     0.821554  0.331535
+   exp3_clahe_opening  clahe_opening      30       0.211448        0.225926           0.077812 0.619048     0.774704  0.326345
+   exp4_clahe_closing  clahe_closing      30       0.220445        0.228510           0.091405 0.640777     0.782074  0.280509
+    exp5_clahe_tophat   clahe_tophat      30       0.277096        0.243980           0.098329 0.659794     0.781693  0.348036
+  exp6_clahe_blackhat clahe_blackhat      30       0.333423        0.314719           0.128709 0.687783     0.828100  0.374732
+  exp7_clahe_gradient clahe_gradient      30       0.240689        0.245965           0.099284 0.647059     0.819215  0.350727
+exp8_best_combination    clahe_combo      30       0.309771        0.295365           0.122736 0.722222     0.838552  0.375954
+[select] {"selected_experiment": "exp6_clahe_blackhat", "strategy": "clahe_blackhat", "criterion": "val_mask_map50", "tiebreak": "val_roc_auc", "val_mask_map50": 0.3147186725997075, "val_roc_auc": 0.828099503209196}

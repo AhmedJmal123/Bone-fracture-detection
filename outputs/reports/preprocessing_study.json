@@ -1,0 +1,9 @@
+{
+  "gallery_images": [
+    "IMG0003713.jpg",
+    "IMG0002847.jpg",
+    "IMG0002303.jpg"
+  ],
+  "cnr_split": "train",
+  "n_images": 501
+}

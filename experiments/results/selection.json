@@ -1,0 +1,8 @@
+{
+  "selected_experiment": "exp6_clahe_blackhat",
+  "strategy": "clahe_blackhat",
+  "criterion": "val_mask_map50",
+  "tiebreak": "val_roc_auc",
+  "val_mask_map50": 0.3147186725997075,
+  "val_roc_auc": 0.828099503209196
+}

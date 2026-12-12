@@ -1,0 +1,46 @@
+{
+  "seed": 42,
+  "leakage": {
+    "image_id_overlap": [],
+    "duplicate_content_across_splits": []
+  },
+  "train": {
+    "n_images": 2854,
+    "n_fractured": 501,
+    "fracture_ratio": 0.1755,
+    "n_instances": 645,
+    "regions": {
+      "leg": 1486,
+      "hand": 896,
+      "mixed": 278,
+      "hip": 125,
+      "shoulder": 69
+    }
+  },
+  "val": {
+    "n_images": 615,
+    "n_fractured": 109,
+    "fracture_ratio": 0.1772,
+    "n_instances": 128,
+    "regions": {
+      "leg": 319,
+      "hand": 193,
+      "mixed": 60,
+      "hip": 27,
+      "shoulder": 16
+    }
+  },
+  "test": {
+    "n_images": 614,
+    "n_fractured": 109,
+    "fracture_ratio": 0.1775,
+    "n_instances": 151,
+    "regions": {
+      "leg": 319,
+      "hand": 192,
+      "mixed": 60,
+      "hip": 27,
+      "shoulder": 16
+    }
+  }
+}

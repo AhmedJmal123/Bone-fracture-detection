@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/raw/
+data/processed/variants/
+*.cache
+yolo11n.pt
+yolo11n-seg.pt
+outputs/reports/app_screens/not_an_image.png
+dist/
+
+# Checkpoints intermédiaires des expériences (les modèles finaux sont dans models/weights/)
+experiments/results/*/weights/

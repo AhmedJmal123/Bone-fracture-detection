@@ -1,0 +1,15 @@
+{
+  "home": "ok",
+  "detection_positive": {
+    "image": "IMG0000467.jpg",
+    "verdict": "\ud83d\udd34 Fracture"
+  },
+  "detection_negative": {
+    "image": "IMG0000001.jpg",
+    "verdict": "\ud83d\udfe2 No Fracture"
+  },
+  "invalid_upload": "graceful error shown",
+  "morphology": "ok",
+  "performance": "ok",
+  "about": "ok"
+}

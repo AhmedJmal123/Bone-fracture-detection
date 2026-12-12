@@ -1,0 +1,57 @@
+# Central configuration. CLI flags of each script override these values.
+seed: 42
+
+data:
+  raw_dir: data/raw/FracAtlas
+  cache_size: 1024          # long side (px) of the cached preprocessed images
+  split_ratios: [0.70, 0.15, 0.15]
+
+yolo:
+  model: yolo11n-seg.pt     # COCO-pretrained; n fits a 6 GB laptop GPU with headroom
+  imgsz: 640
+  epochs: 30                # identical budget for every preprocessing experiment (~45 min each on an RTX 3050 laptop)
+  patience: 10              # early stopping on validation fitness
+  batch: 16
+  workers: 4
+  cache: disk               # pre-decoded resized .npy files (data loading is the bottleneck on Windows).
+                            # NOT 'ram': Windows spawns DataLoader workers, each gets its own copy of the RAM
+                            # cache -> MemoryError when workers are re-created at close_mosaic.
+  optimizer: auto
+  # augmentation (training split only; geometric ops are applied jointly to image + mask)
+  augment:
+    hsv_h: 0.0              # X-rays are grayscale: no hue / saturation jitter
+    hsv_s: 0.0
+    hsv_v: 0.3              # brightness / contrast variation
+    degrees: 10.0           # small rotations
+    translate: 0.1
+    scale: 0.25
+    shear: 0.0
+    perspective: 0.0
+    flipud: 0.0             # vertical flips are not anatomically plausible
+    fliplr: 0.5             # left/right limbs are mirror images
+    mosaic: 0.5
+    mixup: 0.0
+    copy_paste: 0.0
+    close_mosaic: 5
+    erasing: 0.0
+
+experiments:               # Experiment table (strategy names defined in preprocessing/image_preprocessing.py)
+  - {name: exp1_original,       strategy: original}
+  - {name: exp2_clahe,          strategy: clahe}
+  - {name: exp3_clahe_opening,  strategy: clahe_opening}
+  - {name: exp4_clahe_closing,  strategy: clahe_closing}
+  - {name: exp5_clahe_tophat,   strategy: clahe_tophat}
+  - {name: exp6_clahe_blackhat, strategy: clahe_blackhat}
+  - {name: exp7_clahe_gradient, strategy: clahe_gradient}
+  # exp8 (best combination) is selected from validation results by evaluation/compare_experiments.py
+
+inference:
+  det_conf: 0.05            # raw detection floor
+  default_image_threshold: 0.25   # replaced by the validation-tuned threshold stored in the weights metadata
+
+classifier:
+  arch: efficientnet_b0
+  imgsz: 384
+  epochs: 15
+  batch: 32
+  lr: 0.0003
